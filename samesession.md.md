@@ -2,22 +2,11 @@
 
 ## Get Memory Addresses
 
-**URL** : `/api/accounts/:pk/`
+**URL** : `/api/gamesession.php`
 
-**URL Parameters** : `pk=[integer]` where `pk` is the ID of the Account on the
-server.
-
-**Method** : `GET`
-
-**Auth required** : YES
-
-**Permissions required** :
-
-User is at least one of the following in relation to the Account requested:
-
-* Owner `OO`
-* Admin `AA`
-* Viewer `VV`
+**URL Parameters** : 
+* `query_type=memory`
+* `game_key=[int]` where game_key is the key that identifies the unique game within the database.
 
 **Data**: `{}`
 
