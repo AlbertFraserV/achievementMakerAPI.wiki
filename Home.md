@@ -1,3 +1,8 @@
-There are two working endpoints.
+# Achievement Maker API Endpoints
 
-`https://www.blipgaming.xyz/api/gamesession.php`
+## Endpoints
+
+Open endpoints require no Authentication.
+
+* [Game Sessions](samesession.md) : `/api/gamesession.php`
+* [Achievement Editor](acheditor.md) : `/api/acheditor.php`
