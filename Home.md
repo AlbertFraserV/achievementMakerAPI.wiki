@@ -1,3 +1,3 @@
-<div>
-Welcome to the achievementMakerAPI wiki!
-</div>
+There are two working endpoints.
+
+`https://www.blipgaming.xyz/api/gamesession.php`
