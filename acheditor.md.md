@@ -3,7 +3,7 @@
 
 ## Get Game Information
 
-**URL** : `/api/acheditor`
+**URL** : `/api/acheditor.php`
 
 **Method** : `GET`
 
