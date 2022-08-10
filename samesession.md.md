@@ -154,31 +154,9 @@
 ```json
 [
   {
-    "ach_key": 1,
+    "al_ach_key": 1,
     "al_key": 1,
-    "al_mem_key": 1,
-    "al_mem_bool_type": "&lt;",
-    "al_mem_comp": null,
-    "al_mem_comp_type": "delta",
-    "ach_desc": "Fire a gun",
-    "al_final_data_type": "int",
-    "al_relation_key": 0,
-    "al_trigger_type": 0,
-    "al_unlock_order": 0,
-    "al_target_cnt": 0
-  },
-  {
-    "ach_key": 1,
-    "al_key": 2,
-    "al_mem_key": 4,
-    "al_mem_bool_type": "=",
-    "al_mem_comp": 0,
-    "al_mem_comp_type": "value",
-    "ach_desc": "Fire a gun",
-    "al_final_data_type": "char",
-    "al_relation_key": 0,
-    "al_trigger_type": 3,
-    "al_unlock_order": 0,
+    "uap_progress": 1,
     "al_target_cnt": 0
   }
 ]
